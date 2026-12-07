@@ -221,7 +221,7 @@ Therefore, real-world uplift models are evaluated using methods such as:
 
 These methods provide estimates rather than directly revealing every customer's true individual uplift.
 
-## Advanced Challenges
+#### Advanced Challenges
 
 #### 1. Observational Data with Propensity Scores
 
