@@ -223,7 +223,7 @@ These methods provide estimates rather than directly revealing every customer's 
 
 ## Advanced Challenges
 
-### 1. Observational Data with Propensity Scores
+#### 1. Observational Data with Propensity Scores
 
 Generate non-randomized observational data using propensity scores.
 
