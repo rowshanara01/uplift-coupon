@@ -156,7 +156,7 @@ Compare the estimated profit from the policy against the actual profit available
 
 This helps evaluate whether the targeting strategy creates additional business value.
 
-### 7. Business Decision-Making
+#### 7. Business Decision-Making
 
 The goal is to maximize profit, not simply maximize purchase probability.
 
