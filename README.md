@@ -133,7 +133,7 @@ It uses treatment and control group information to estimate individual treatment
 
 It can be especially useful when treatment and control group sizes are imbalanced.
 
-###3 5. Qini Curve and AUUC
+#### 5. Qini Curve and AUUC
 
 Traditional classification metrics such as accuracy and AUC are not sufficient to evaluate uplift models.
 
