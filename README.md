@@ -193,7 +193,7 @@ This helps prevent overfitting and data leakage.
 
 #### Important Things to Remember
 
-### 1. Correlation Is Not Causation
+###3 1. Correlation Is Not Causation
 
 A correlation between coupon usage and purchases does not prove that coupons caused those purchases.
 
