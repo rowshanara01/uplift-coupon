@@ -179,7 +179,7 @@ Expected Profit = $15
 
 The company can use this calculation to decide whether offering a coupon is financially worthwhile.
 
-### 8. Train, Validation, and Test Strategy
+#### 8. Train, Validation, and Test Strategy
 
 Split the dataset into three parts:
 
