@@ -146,7 +146,7 @@ These metrics evaluate how effectively the model ranks customers according to th
 
 The objective is to identify customers who generate the greatest additional response from a coupon campaign.
 
-### 6. Policy Evaluation Using IPS
+#### 6. Policy Evaluation Using IPS
 
 Evaluate how profitable a coupon-targeting strategy would be using randomized experiment data.
 
