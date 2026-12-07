@@ -83,7 +83,7 @@ These endpoints predict individual customer uplift scores or process multiple cu
 
 #### What Real-World Companies Use in Uplift Modeling
 
-### 1. Randomized Controlled Trials (RCT)
+#### 1. Randomized Controlled Trials (RCT)
 
 Learn causal effects using randomized experiment data.
 
