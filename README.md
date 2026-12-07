@@ -233,7 +233,7 @@ Then investigate where the model makes incorrect predictions because of confound
 
 Compare the results with randomized experiment data.
 
-### 2. Doubly Robust Estimation
+#### 2. Doubly Robust Estimation
 
 Implement a DR-Learner (Doubly Robust Learner).
 
