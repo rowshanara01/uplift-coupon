@@ -249,7 +249,7 @@ Use Matplotlib to visualize the Qini Curve.
 
 Compare different uplift models and understand which model identifies valuable customers more effectively.
 
-### 4. Budget-Constrained Optimization
+#### 4. Budget-Constrained Optimization
 
 Assume the company has a limited coupon budget.
 
