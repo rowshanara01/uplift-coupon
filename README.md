@@ -96,7 +96,7 @@ Compare their purchase behavior to estimate the incremental effect of the coupon
 
 Randomization helps reduce confounding and makes causal effect estimation more reliable.
 
-### 2. S-Learner
+#### 2. S-Learner
 
 The S-Learner uses a single machine learning model.
 
