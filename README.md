@@ -191,7 +191,7 @@ Use the validation set for model selection and report test performance only once
 
 This helps prevent overfitting and data leakage.
 
-## Important Things to Remember
+#### Important Things to Remember
 
 ### 1. Correlation Is Not Causation
 
