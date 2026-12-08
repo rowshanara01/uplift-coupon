@@ -259,7 +259,7 @@ Target only 20% of customers while maximizing total incremental profit.
 
 Develop a targeting strategy that selects the most profitable customers within the available budget.
 
-### 5. Uplift Confidence Intervals
+### 5. Uplift Confidence Intervals ####
 
 Use Bootstrap sampling to estimate confidence intervals for uplift predictions and model performance.
 
