@@ -243,7 +243,7 @@ Combine:
 
 This provides another approach to estimating individual treatment effects and can remain consistent when either the outcome model or propensity model is correctly specified, under the required causal assumptions.
 
-### 3. Plot the Qini Curve
+#### 3. Plot the Qini Curve ####
 
 Use Matplotlib to visualize the Qini Curve.
 
