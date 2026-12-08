@@ -265,7 +265,7 @@ Use Bootstrap sampling to estimate confidence intervals for uplift predictions a
 
 This helps understand how uncertain the estimated treatment effects are.
 
-#### 6. Multi-Treatment Uplift Modeling
+#### 6. Multi-Treatment Uplift Modeling ####
 
 Extend the project to support multiple treatment options:
 
