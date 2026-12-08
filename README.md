@@ -125,7 +125,7 @@ The T-Learner trains two separate models:
 
 The difference between their predictions estimates the treatment effect.
 
-#### 4. X-Learner
+#### 4. X-Learner ####
 
 The X-Learner is an advanced meta-learning approach.
 
