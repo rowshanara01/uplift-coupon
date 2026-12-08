@@ -205,7 +205,7 @@ This creates a confounding problem in observational data.
 
 That is why companies conduct randomized controlled trials (RCTs) to estimate causal effects more reliably.
 
-### 2. True Uplift Is Usually Unknown in Real Life ####
+#### 2. True Uplift Is Usually Unknown in Real Life ####
 
 In synthetic datasets, we can know the true treatment effect because the data generation process is controlled.
 
