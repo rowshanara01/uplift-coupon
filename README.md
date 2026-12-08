@@ -279,7 +279,7 @@ Instead of simply deciding whether to send a coupon, the system should determine
 
 ---
 
-## Project Goal
+#### Project Goal ####
 
 Build an end-to-end, production-oriented Causal Machine Learning system that identifies which customers are genuinely influenced by marketing campaigns.
 
